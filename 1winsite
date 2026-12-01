@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>मेरी पहली वेबसाइट</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+            text-align: center;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 30px 20px;
+        }
+        .container {
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #28a745;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+        footer {
+            background-color: #222;
+            color: #aaa;
+            padding: 15px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>मेरी वेबसाइट में आपका स्वागत है!</h1>
+        <p>यह मेरा पहला वेब पेज है</p>
+    </header>
+
+    <div class="container">
+        <h2>हमारे बारे में</h2>
+        <p>नमस्ते! मैंने यह वेबसाइट खुद बनाई है। यहाँ आपको मेरी सेवाओं और काम से जुड़ी सभी जानकारी मिलेगी।</p>
+        <a href="#" class="btn">संपर्क करें</a>
+    </div>
+
+    <footer>
+        <p>© 2026 मेरी वेबसाइट | सर्वाधिकार सुरक्षित</p>
+    </footer>
+
+</body>
+</html>
